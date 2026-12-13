@@ -1517,3 +1517,219 @@ html body dl.work.meta > dd.relationship li {
   border: 0 !important;
   box-shadow: none !important;
 }
+
+/* =====================================================================
+   LIVE-SITE FIXES (checked on the real pages, Dec 13)
+   ===================================================================== */
+
+/* the crest sits in the middle of the header, not floated left */
+
+#header .heading,
+#header h1.heading {
+  float: none !important;
+  width: auto !important;
+  clear: both;
+}
+
+/* site news banner: a pink card with a brown edge, readable links */
+
+#admin-banner,
+.announcement,
+div.announcement.group {
+  background: var(--pc-pk) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-faint) 0px, var(--pc-faint) 1px, transparent 1px, transparent 6px) !important;
+  color: var(--pc-pk-ink) !important;
+  border: 1px solid var(--pc-pk-ink) !important;
+  border-radius: 4px !important;
+  box-shadow: inset 0 0 0 4px var(--pc-pk), inset 0 0 0 5px var(--pc-pk-ink) !important;
+  padding: 1em 3em 1em 1.6em !important;
+  margin: 1em 1.5em !important;
+}
+
+#admin-banner *,
+.announcement * {
+  color: var(--pc-pk-ink) !important;
+  background-color: transparent !important;
+}
+
+#admin-banner a,
+.announcement a {
+  text-decoration: underline !important;
+  font-style: italic;
+}
+
+#admin-banner button,
+#admin-banner .submit,
+#admin-banner input[type="submit"],
+.announcement button {
+  background: var(--pc-br) !important;
+  color: var(--pc-br-ink) !important;
+  border: 1px solid var(--pc-br-ink) !important;
+  box-shadow: none !important;
+}
+
+/* tags never get a grey box, visited or not */
+
+a.tag,
+a.tag:link,
+a.tag:visited,
+.tags a.tag:visited,
+.blurb .tags a.tag:visited,
+.tag a:visited {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+a.tag:visited {
+  opacity: 0.85;
+}
+
+/* filter sidebar: quiet rows instead of big pills */
+
+.filters .expander,
+form.filters .expander,
+.filters button.expander {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--pc-faint) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: var(--pc-ink) !important;
+  width: 100% !important;
+  text-align: left !important;
+  padding: 0.35em 0.2em !important;
+  font-variant: small-caps;
+  font-style: normal;
+  letter-spacing: 0.08em;
+}
+
+.filters .expander:hover,
+.filters .expander:focus {
+  background: transparent !important;
+  color: var(--pc-rose) !important;
+  box-shadow: none !important;
+}
+
+.filters .expander[aria-expanded="true"] {
+  color: var(--pc-rose) !important;
+}
+
+/* dashboard menu: plain centered words, the current page is the pill */
+
+#dashboard .actions a,
+#dashboard .actions a:link,
+#dashboard .actions a:visited,
+#dashboard a {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--pc-ink) !important;
+  text-align: center !important;
+  display: block;
+  padding: 0.3em 0.6em !important;
+  margin: 0.1em 0.4em !important;
+}
+
+#dashboard .actions a:hover,
+#dashboard a:hover {
+  background: transparent !important;
+  color: var(--pc-rose) !important;
+  box-shadow: none !important;
+}
+
+#dashboard .current,
+#dashboard span.current {
+  display: block;
+  text-align: center !important;
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+  border: 1px solid var(--pc-pk-ink) !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 0 0 2px var(--pc-pk), inset 0 0 0 3px var(--pc-rule) !important;
+  padding: 0.3em 0.6em !important;
+  margin: 0.1em 0.4em !important;
+  font-style: italic;
+  font-variant: small-caps;
+}
+
+/* lists inside framed boxes stay see-through (no white sheet) */
+
+.listbox .index,
+.listbox > .index,
+.listbox ul.index,
+#user-works .index,
+#user-series .index,
+#user-bookmarks .index {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* footer: plain italic links, no pills, no dark boxes */
+
+#footer .actions a,
+#footer .actions a:link,
+#footer .actions a:visited,
+#footer ul a {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--pc-soft) !important;
+  padding: 0.1em 0 !important;
+  font-variant: normal;
+  letter-spacing: 0.01em;
+}
+
+#footer .actions a:hover,
+#footer ul a:hover {
+  background: transparent !important;
+  color: var(--pc-rose) !important;
+  box-shadow: none !important;
+}
+
+#footer .module,
+#footer .group,
+#footer ul.navigation {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* AO3 sets news dates and counts in a typewriter font; match the rest */
+
+p.meta,
+p.meta *,
+.news .meta,
+.news .meta *,
+.datetime,
+.published,
+.comment .posted {
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
+}
+
+/* form section labels (search pages, settings) */
+
+fieldset legend,
+form legend {
+  background: var(--pc-br) !important;
+  color: var(--pc-br-ink) !important;
+  border: 1px solid var(--pc-br-ink) !important;
+  border-radius: 999px !important;
+  padding: 0.15em 1em !important;
+  font-variant: small-caps;
+  letter-spacing: 0.1em;
+  box-shadow: none !important;
+}
+
+input[type="text"],
+input[type="search"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 3px !important;
+}
