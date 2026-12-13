@@ -1,0 +1,66 @@
+/* PINK & COCOA, dark mode colors.
+   AO3 Advanced settings for this skin: Media = (prefers-color-scheme: dark)
+   Only the colors change here. html:root beats the main skin's :root. */
+
+html:root {
+  --pc-page: #261a18;
+  --pc-paper: #2c1f1d;
+  --pc-paper-2: #342422;
+  --pc-ink: #f6e6e3;
+  --pc-soft: #c9a5a0;
+  --pc-rose: #f0b6c0;
+  --pc-link: #f4c3cb;
+  --pc-link-seen: #d9a3ad;
+  --pc-line: #4a3431;
+  --pc-pk: #f0b6c0;
+  --pc-pk-ink: #2a1b19;
+  --pc-br: #3a2622;
+  --pc-br-ink: #f0b6c0;
+  --pc-hd-bg: #3a2622;
+  --pc-hd-ink: #f0b6c0;
+  --pc-nav-bg: #f0b6c0;
+  --pc-nav-ink: #2a1b19;
+  --pc-rule: rgba(240, 182, 192, 0.55);
+  --pc-faint: rgba(240, 182, 192, 0.22);
+  --pc-wash: rgba(240, 182, 192, 0.06);
+  --pc-shadow: rgba(0, 0, 0, 0.45);
+  --pc-select: #6b3f48;
+  --pc-stripe: rgba(240, 182, 192, 0.045);
+  --pc-glow: rgba(240, 182, 192, 0.16);
+  --pc-pearl: #f6dfe3;
+  --pc-pearl-edge: #b88690;
+}
+
+/* the drawn pieces, pink ink for dark mode */
+
+html:root #header .heading a {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/crest-pink.png") !important;
+}
+
+html:root #header::after {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/band-pink.png") !important;
+}
+
+html:root #workskin {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+}
+
+html:root li.blurb,
+html:root #dashboard {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+}
+
+html:root dl.work.meta > dt::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/ribbon-pink.png") !important;
+}
+
+html:root #workskin .preface h3.byline.heading::after,
+html:root #chapters h3.title::after,
+html:root #chapters .userstuff hr,
+html:root #workskin .userstuff hr {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/divider-pink.png") !important;
+}
+
+html:root #workskin::after {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/musicbox-pink.png") !important;
+}

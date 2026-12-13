@@ -1,0 +1,81 @@
+/* PINK & COCOA, phone layout.
+   AO3 Advanced settings for this skin: Media = only screen and (max-width: 42em)
+   Every rule starts with "html body" so it beats the main skin on small screens. */
+
+html body #main {
+  padding: 0.6em 0.5em 1.5em !important;
+}
+
+html body #workskin {
+  padding: 1.6em 1.9em 1.8em !important;
+  border-radius: 6px !important;
+}
+
+html body #workskin .userstuff,
+html body #chapters .userstuff {
+  font-size: 1.06em !important;
+  line-height: 1.7 !important;
+  padding: 0 !important;
+}
+
+html body #header .heading {
+  padding: 0.5em 0.6em 0.3em !important;
+}
+
+html body #header .heading a {
+  font-size: 1.15em !important;
+}
+
+html body #header .primary {
+  padding: 0.2em 0.3em !important;
+}
+
+html body li.blurb,
+html body .index .blurb {
+  padding: 0.9em 0.8em !important;
+  margin: 0.7em 0 !important;
+}
+
+html body ul.work.navigation.actions li,
+html body .work.navigation.actions li {
+  margin: 0.2em !important;
+}
+
+html body .actions a,
+html body .actions input,
+html body .actions button,
+html body input[type="submit"],
+html body button {
+  padding: 0.45em 0.9em !important;
+  min-height: 2.4em !important;
+}
+
+html body dl.work.meta {
+  padding: 0.9em 0.8em !important;
+}
+
+html body #feedback .comment,
+html body li.comment {
+  padding: 0.8em 0.7em !important;
+}
+
+html body #workskin {
+  background-size: 62px 62px, 62px 62px, 62px 62px, 62px 62px, 10px 34px, 10px 34px, auto !important;
+  background-position: left 6px top 6px, right 6px top 6px, left 6px bottom 6px, right 6px bottom 6px, left 9px top 0, right 9px top 0, 0 0 !important;
+  padding: 3.4em 1.7em 8em !important;
+}
+
+html body #header .heading a {
+  height: 8.5em !important;
+}
+
+html body li.blurb,
+html body #dashboard {
+  background-size: 42px 42px, 42px 42px, 42px 42px, 42px 42px, auto !important;
+  padding: 1.4em 1.5em !important;
+}
+
+html body dl.work.meta > dt::before {
+  min-width: 11em;
+  padding: 0.9em 2.1em 0.95em !important;
+}

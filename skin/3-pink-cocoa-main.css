@@ -1,0 +1,1466 @@
+/* PINK & COCOA, main skin. Type: Site Skin. Media: leave on "all".
+   Parent skins (Advanced > Parent Skins): Pink & Cocoa Dark, then Pink & Cocoa Phone.
+   Light colors live here. The dark parent swaps them when your device is in dark mode.
+   Built from the bonded stores chapter page: pinstripe wallpaper, nested hairline frames,
+   lowercase display titles, spaced small capital labels. */
+
+/* ---------- colors ---------- */
+
+:root {
+  --pc-page: #f3eaea;
+  --pc-paper: #fbf6f6;
+  --pc-paper-2: #f7eded;
+  --pc-ink: #3a2622;
+  --pc-soft: #7d5d58;
+  --pc-rose: #b86c7b;
+  --pc-link: #9a4c5e;
+  --pc-link-seen: #7e4f5a;
+  --pc-line: #e6cfd0;
+  --pc-pk: #f1d3d9;
+  --pc-pk-ink: #4a302b;
+  --pc-br: #4a302b;
+  --pc-br-ink: #f6d3d9;
+  --pc-hd-bg: #f1d3d9;
+  --pc-hd-ink: #4a302b;
+  --pc-nav-bg: #4a302b;
+  --pc-nav-ink: #f6d3d9;
+  --pc-rule: rgba(184, 108, 123, 0.6);
+  --pc-faint: rgba(184, 108, 123, 0.25);
+  --pc-wash: rgba(184, 108, 123, 0.06);
+  --pc-shadow: rgba(58, 38, 34, 0.16);
+  --pc-select: #f3c3cc;
+  --pc-stripe: rgba(184, 108, 123, 0.07);
+  --pc-glow: rgba(184, 108, 123, 0.12);
+  --pc-pearl: #f8e4e8;
+  --pc-pearl-edge: #c08d97;
+}
+
+/* ---------- the room: pinstripe wallpaper ---------- */
+
+body,
+#outer {
+  background-color: var(--pc-page) !important;
+  color: var(--pc-ink) !important;
+}
+
+body {
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  -webkit-text-size-adjust: 100%;
+}
+
+#outer,
+#main {
+  background: transparent !important;
+  color: var(--pc-ink) !important;
+}
+
+::selection {
+  background-color: var(--pc-select);
+  color: var(--pc-ink);
+}
+
+a,
+a:link {
+  color: var(--pc-link) !important;
+  text-decoration-color: var(--pc-faint) !important;
+}
+
+a:visited {
+  color: var(--pc-link-seen) !important;
+}
+
+a:hover,
+a:focus {
+  color: var(--pc-ink) !important;
+  background-color: var(--pc-faint) !important;
+  border-radius: 3px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--pc-rose) !important;
+  outline-offset: 2px !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.heading {
+  color: var(--pc-ink) !important;
+  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-weight: 400 !important;
+}
+
+h2.heading {
+  color: var(--pc-rose) !important;
+  text-transform: lowercase;
+  letter-spacing: 0.02em;
+  text-align: center;
+  font-size: 1.9em !important;
+}
+
+/* ---------- header ---------- */
+
+#header {
+  background-color: var(--pc-page) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px), linear-gradient(180deg, var(--pc-glow), transparent) !important;
+  border-bottom: 1px solid var(--pc-rule) !important;
+  box-shadow: 0 1px 0 var(--pc-page), 0 2px 0 var(--pc-faint) !important;
+}
+
+#header .heading {
+  background: transparent !important;
+  text-align: center;
+}
+
+#header .heading a,
+#header .heading a:visited {
+  color: var(--pc-rose) !important;
+  font-family: "Snell Roundhand", "Apple Chancery", cursive !important;
+  font-weight: 400 !important;
+  background: transparent !important;
+}
+
+#header .heading sup {
+  color: var(--pc-soft) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+}
+
+#header .logo {
+  filter: hue-rotate(-20deg) saturate(0.55) brightness(1.1);
+}
+
+#header .primary {
+  background: var(--pc-paper) !important;
+  background-image: none !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 14px !important;
+  box-shadow: inset 0 0 0 3px var(--pc-paper), inset 0 0 0 4px var(--pc-faint), 0 8px 18px -12px var(--pc-shadow) !important;
+  margin: 0.2em 0.8em 0.6em !important;
+}
+
+#header .primary a,
+#header .primary a:visited,
+#header .primary .current {
+  color: var(--pc-ink) !important;
+  background: transparent !important;
+  text-shadow: none !important;
+  font-style: italic;
+}
+
+#header .primary li:hover > a,
+#header .primary a:hover,
+#header .primary a:focus {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+  border-radius: 999px !important;
+}
+
+#header .dropdown .menu,
+#header .menu,
+#header .primary .menu,
+.dropdown .menu {
+  background: var(--pc-paper) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 8px !important;
+  box-shadow: inset 0 0 0 3px var(--pc-paper), inset 0 0 0 4px var(--pc-faint), 0 10px 24px -10px var(--pc-shadow) !important;
+}
+
+#header .dropdown .menu a,
+#header .menu a,
+.dropdown .menu a {
+  color: var(--pc-ink) !important;
+  font-style: normal;
+}
+
+#header .dropdown .menu a:hover,
+#header .menu a:hover,
+.dropdown .menu a:hover {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+}
+
+#header .user a,
+#greeting a,
+#greeting .user a {
+  color: var(--pc-ink) !important;
+  font-style: italic;
+}
+
+#header #search .text,
+#header input[type="text"] {
+  background: var(--pc-paper-2) !important;
+  color: var(--pc-ink) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  font-style: italic;
+}
+
+/* ---------- footer ---------- */
+
+#footer {
+  background-color: var(--pc-page) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  color: var(--pc-soft) !important;
+  border-top: 1px solid var(--pc-rule) !important;
+  box-shadow: inset 0 3px 0 var(--pc-page), inset 0 4px 0 var(--pc-faint) !important;
+}
+
+#footer a,
+#footer a:visited {
+  color: var(--pc-soft) !important;
+  background: transparent !important;
+  font-style: italic;
+}
+
+#footer .heading {
+  color: var(--pc-rose) !important;
+  background: transparent !important;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.75em !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+}
+
+/* ---------- buttons: pink pills with a brown hairline, brown on hover ---------- */
+
+.actions a,
+.actions a:link,
+.actions a:visited,
+.action,
+.action:link,
+.actions button,
+.actions input,
+.actions label,
+input[type="submit"],
+input[type="button"],
+button,
+.navigation .current,
+.actions .current {
+  background: var(--pc-pk) !important;
+  background-image: none !important;
+  color: var(--pc-pk-ink) !important;
+  border: 1px solid var(--pc-pk-ink) !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 0 0 2px var(--pc-pk), inset 0 0 0 3px var(--pc-rule), 0 4px 10px -6px var(--pc-shadow) !important;
+  text-shadow: none !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  padding: 0.3em 1em !important;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.actions a:hover,
+.actions a:focus,
+.action:hover,
+.action:focus,
+.actions button:hover,
+.actions input:hover,
+.actions label:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+button:hover,
+button:focus {
+  background: var(--pc-br) !important;
+  color: var(--pc-br-ink) !important;
+  border-color: var(--pc-br-ink) !important;
+  box-shadow: inset 0 0 0 2px var(--pc-br), inset 0 0 0 3px var(--pc-rule) !important;
+}
+
+.actions a:active,
+button:active,
+input[type="submit"]:active {
+  box-shadow: inset 0 2px 4px var(--pc-shadow) !important;
+}
+
+/* ---------- forms ---------- */
+
+input,
+select,
+textarea,
+input[type="text"],
+input[type="password"],
+input[type="email"],
+.autocomplete input {
+  background: var(--pc-paper) !important;
+  color: var(--pc-ink) !important;
+  border: 1px solid var(--pc-line) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 1px 2px var(--pc-shadow) !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--pc-rose) !important;
+}
+
+fieldset,
+form dl,
+fieldset fieldset,
+fieldset dl dl {
+  background: var(--pc-paper-2) !important;
+  border: 1px solid var(--pc-line) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+legend {
+  color: var(--pc-rose) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.75em !important;
+}
+
+.autocomplete .added,
+.autocomplete li.added,
+li.added.tag {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+  border: 1px solid var(--pc-pk-ink) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--pc-rose);
+  box-shadow: none !important;
+}
+
+/* ---------- sidebar: dashboard and filters ---------- */
+
+#dashboard,
+#dashboard.own,
+.dashboard {
+  border-color: var(--pc-rule) !important;
+}
+
+#dashboard a,
+#dashboard span {
+  color: var(--pc-ink) !important;
+  border-radius: 999px !important;
+  font-style: italic;
+}
+
+#dashboard a:hover,
+#dashboard .current,
+#dashboard span.current {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+  box-shadow: inset 0 0 0 1px var(--pc-pk-ink) !important;
+}
+
+#dashboard ul {
+  border-top: 1px solid var(--pc-line) !important;
+}
+
+form.filters,
+.filters,
+form.filters fieldset,
+.filters dl {
+  background: var(--pc-paper) !important;
+  border-color: var(--pc-line) !important;
+  color: var(--pc-ink) !important;
+}
+
+.filters dt,
+.filters .group dt,
+.filters .expander {
+  color: var(--pc-ink) !important;
+  border-color: var(--pc-line) !important;
+  background-color: transparent !important;
+}
+
+/* ---------- the shelf: each work blurb is a framed card ---------- */
+
+li.blurb,
+.index .blurb,
+.listbox,
+.bookmark.blurb,
+.work.blurb,
+.series.blurb {
+  background-color: var(--pc-paper) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 4px !important;
+  box-shadow: inset 0 0 0 5px var(--pc-paper), inset 0 0 0 6px var(--pc-faint), 0 0 0 4px var(--pc-page), 0 0 0 5px var(--pc-faint), 0 14px 26px -18px var(--pc-shadow) !important;
+  padding: 1.2em 1.3em !important;
+  margin: 1.3em 0.3em !important;
+}
+
+li.blurb:nth-of-type(even),
+.index .blurb:nth-of-type(even) {
+  background-color: var(--pc-paper-2) !important;
+  border-color: var(--pc-br) !important;
+  box-shadow: inset 0 0 0 5px var(--pc-paper-2), inset 0 0 0 6px var(--pc-rule), 0 0 0 4px var(--pc-page), 0 0 0 5px var(--pc-faint), 0 14px 26px -18px var(--pc-shadow) !important;
+}
+
+.blurb .heading,
+.blurb h4.heading {
+  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-size: 1.2em !important;
+  color: var(--pc-soft) !important;
+}
+
+.blurb .heading a:first-child {
+  color: var(--pc-rose) !important;
+  font-weight: 400 !important;
+  text-transform: lowercase;
+  font-size: 1.25em;
+  letter-spacing: 0.01em;
+}
+
+.blurb .heading a:first-child:hover {
+  color: var(--pc-ink) !important;
+}
+
+.blurb .heading a + a,
+.blurb .heading a[rel="author"] {
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+  font-size: 0.85em;
+}
+
+.blurb .fandoms a,
+.blurb h5.fandoms a {
+  color: var(--pc-soft) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+}
+
+.blurb .datetime,
+.datetime {
+  color: var(--pc-soft) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-size: 0.75em !important;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.blurb .tags,
+ul.tags {
+  line-height: 1.8 !important;
+  font-style: italic;
+}
+
+.blurb .tags a.tag,
+.tags a.tag {
+  border-bottom: 0 !important;
+}
+
+.tags .warnings a.tag,
+li.warnings a.tag {
+  color: var(--pc-ink) !important;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.82em;
+}
+
+.tags .relationships a.tag,
+li.relationships a.tag {
+  color: var(--pc-rose) !important;
+}
+
+.tags .characters a.tag,
+li.characters a.tag {
+  color: var(--pc-ink) !important;
+}
+
+.tags .freeforms a.tag,
+li.freeforms a.tag {
+  color: var(--pc-soft) !important;
+}
+
+.blurb blockquote.userstuff,
+.blurb .summary {
+  color: var(--pc-ink) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+  border-top: 1px solid var(--pc-faint) !important;
+  border-bottom: 1px solid var(--pc-faint) !important;
+  padding: 0.6em 0.4em !important;
+  margin: 0.8em 0 !important;
+}
+
+dl.stats,
+.blurb dl.stats {
+  color: var(--pc-soft) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-size: 0.78em !important;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+dl.stats dd,
+dl.stats dd a {
+  color: var(--pc-ink) !important;
+}
+
+dl.stats dt {
+  color: var(--pc-soft) !important;
+}
+
+.blurb .series a,
+.blurb .collections a {
+  color: var(--pc-link) !important;
+}
+
+/* ---------- pagination ---------- */
+
+.pagination a,
+.pagination span,
+ol.pagination li a {
+  color: var(--pc-ink) !important;
+  border: 1px solid transparent !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  font-style: italic;
+}
+
+.pagination a:hover,
+.pagination .current,
+ol.pagination .current,
+ol.pagination span.current {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+  border: 1px solid var(--pc-pk-ink) !important;
+}
+
+/* ---------- the reading page ---------- */
+
+.wrapper,
+dl.work.meta,
+.work.meta.group {
+  background-color: var(--pc-paper) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 4px !important;
+  box-shadow: inset 0 0 0 5px var(--pc-paper), inset 0 0 0 6px var(--pc-faint) !important;
+  color: var(--pc-ink) !important;
+}
+
+dl.work.meta dt {
+  color: var(--pc-rose) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-size: 0.72em !important;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+dl.work.meta dd {
+  color: var(--pc-ink) !important;
+  font-style: italic;
+}
+
+ul.work.navigation.actions {
+  margin-top: 1em !important;
+}
+
+#workskin {
+  background-color: var(--pc-paper) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px), linear-gradient(180deg, var(--pc-glow), transparent 30%) !important;
+  color: var(--pc-ink) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 0 0 9px var(--pc-paper), inset 0 0 0 10px var(--pc-rule), inset 0 0 0 13px var(--pc-paper), inset 0 0 0 14px var(--pc-faint), 0 0 0 6px var(--pc-page), 0 0 0 7px var(--pc-rule), 0 28px 50px -30px var(--pc-shadow) !important;
+  padding: 3em 2.2em 3.2em !important;
+  margin: 1.6em auto !important;
+  max-width: 46em !important;
+}
+
+#workskin .preface,
+.preface.group {
+  background: transparent !important;
+  border: 0 !important;
+  color: var(--pc-ink) !important;
+}
+
+#workskin .preface .title,
+h2.title.heading {
+  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-weight: 400 !important;
+  color: var(--pc-rose) !important;
+  font-size: 2.6em !important;
+  line-height: 1.1 !important;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+  text-align: center !important;
+  margin: 0.2em 0 0.25em !important;
+}
+
+#workskin .preface .byline,
+#workskin .preface h3.byline.heading,
+h3.byline.heading {
+  text-align: center !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+  color: var(--pc-soft) !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-size: 1em !important;
+}
+
+#workskin .preface .byline a {
+  color: var(--pc-rose) !important;
+}
+
+#workskin .chapter .preface .title,
+#chapters h3.title,
+.chapter h3.title {
+  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-weight: 400 !important;
+  text-align: center !important;
+  text-transform: lowercase;
+  color: var(--pc-rose) !important;
+  font-size: 1.7em !important;
+  margin: 1.8em 0 1.2em !important;
+}
+
+#chapters h3.title::before {
+  content: "";
+  display: block;
+  width: 8em;
+  height: 1px;
+  margin: 0 auto 0.7em;
+  background-image: linear-gradient(90deg, transparent, var(--pc-rose), transparent);
+}
+
+#chapters h3.title::after {
+  content: "";
+  display: block;
+  width: 3em;
+  height: 1px;
+  margin: 0.7em auto 0;
+  background-image: linear-gradient(90deg, transparent, var(--pc-rose), transparent);
+}
+
+#chapters h3.title a {
+  color: var(--pc-soft) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.5em;
+  display: inline;
+  margin-right: 0.2em;
+  vertical-align: 0.2em;
+}
+
+#workskin .summary,
+#workskin .notes,
+#workskin .preface .summary,
+#workskin .preface .notes,
+#workskin .end.notes {
+  background-color: var(--pc-paper-2) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 4px) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 3px !important;
+  box-shadow: inset 0 0 0 4px var(--pc-paper-2), inset 0 0 0 5px var(--pc-rule), 0 0 0 3px var(--pc-paper), 0 0 0 4px var(--pc-faint) !important;
+  padding: 1em 1.4em 0.6em !important;
+  margin: 1.6em auto !important;
+  max-width: 34em;
+  font-style: italic;
+}
+
+#workskin .summary h3,
+#workskin .notes h3,
+#workskin .end.notes h3 {
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-size: 0.72em !important;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  text-align: center;
+  font-style: normal;
+  color: var(--pc-rose) !important;
+  font-weight: 400 !important;
+  margin: 0 0 0.6em !important;
+}
+
+#workskin .summary blockquote,
+#workskin .notes blockquote {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+#workskin .userstuff,
+#chapters .userstuff,
+.userstuff {
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  color: var(--pc-ink);
+  line-height: 1.8 !important;
+}
+
+#chapters .userstuff,
+#workskin > .userstuff {
+  font-size: 1.14em !important;
+  max-width: 37em !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0 0.4em !important;
+  hyphens: manual;
+}
+
+#chapters .userstuff p,
+#workskin .userstuff p {
+  margin: 0 0 1.15em !important;
+}
+
+#chapters .userstuff > p:first-of-type::first-letter {
+  float: left;
+  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif;
+  font-size: 3.9em;
+  line-height: 0.85;
+  padding: 0.06em 0.12em 0 0;
+  color: var(--pc-rose);
+}
+
+#chapters .userstuff em,
+#chapters .userstuff i {
+  color: var(--pc-rose);
+}
+
+#chapters .userstuff hr,
+#workskin .userstuff hr {
+  border: 0 !important;
+  height: 1px !important;
+  width: 10em !important;
+  margin: 2.6em auto !important;
+  overflow: visible !important;
+  text-align: center;
+  background-image: linear-gradient(90deg, transparent, var(--pc-rose) 35%, transparent 45%, transparent 55%, var(--pc-rose) 65%, transparent) !important;
+}
+
+#chapters .userstuff hr::after,
+#workskin .userstuff hr::after {
+  content: "♡";
+  display: inline-block;
+  position: relative;
+  top: -0.75em;
+  color: var(--pc-rose);
+  font-size: 0.95em;
+  line-height: 1;
+}
+
+#chapters .userstuff blockquote,
+#workskin .userstuff blockquote {
+  border-left: 1px solid var(--pc-rule) !important;
+  padding-left: 1em !important;
+  margin-left: 0.4em !important;
+  font-style: italic;
+  color: var(--pc-ink);
+}
+
+#chapters .userstuff a,
+#workskin .userstuff a {
+  text-decoration: underline !important;
+  text-decoration-color: var(--pc-rule) !important;
+}
+
+#chapters .chapter {
+  margin-bottom: 2em !important;
+}
+
+/* ---------- kudos and comments ---------- */
+
+#kudos,
+.kudos {
+  color: var(--pc-soft) !important;
+  background: transparent !important;
+  border-color: var(--pc-line) !important;
+  font-style: italic;
+  text-align: center;
+}
+
+#kudos a {
+  color: var(--pc-rose) !important;
+}
+
+#feedback,
+#comments_placeholder {
+  color: var(--pc-ink) !important;
+}
+
+#feedback .comment,
+li.comment,
+.comment,
+.thread .comment {
+  background-color: var(--pc-paper) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 4px !important;
+  box-shadow: inset 0 0 0 4px var(--pc-paper), inset 0 0 0 5px var(--pc-faint) !important;
+  color: var(--pc-ink) !important;
+}
+
+li.comment.odd,
+.thread .odd {
+  background-color: var(--pc-paper-2) !important;
+  box-shadow: inset 0 0 0 4px var(--pc-paper-2), inset 0 0 0 5px var(--pc-rule) !important;
+}
+
+.comment h4.heading,
+.comment .byline,
+h4.heading.byline {
+  background: transparent !important;
+  color: var(--pc-soft) !important;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-style: italic;
+  border-bottom: 1px solid var(--pc-faint) !important;
+}
+
+.comment h4.heading a {
+  color: var(--pc-rose) !important;
+}
+
+.comment blockquote.userstuff,
+.comment .userstuff {
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  color: var(--pc-ink) !important;
+}
+
+.comment .icon,
+li.comment .icon {
+  border-radius: 50% !important;
+  box-shadow: 0 0 0 2px var(--pc-paper), 0 0 0 3px var(--pc-rule) !important;
+}
+
+/* ---------- notices and odds and ends ---------- */
+
+.flash,
+.notice,
+.flash.notice,
+.comment_notice,
+.kudos_notice {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+  border: 1px solid var(--pc-pk-ink) !important;
+  border-radius: 4px !important;
+  box-shadow: inset 0 0 0 3px var(--pc-pk), inset 0 0 0 4px var(--pc-rule) !important;
+  font-style: italic;
+}
+
+.flash.error,
+.error,
+.caution {
+  background: var(--pc-br) !important;
+  color: var(--pc-br-ink) !important;
+  border: 1px solid var(--pc-br-ink) !important;
+  border-radius: 4px !important;
+  box-shadow: inset 0 0 0 3px var(--pc-br), inset 0 0 0 4px var(--pc-rule) !important;
+}
+
+.flash a,
+.notice a {
+  color: inherit !important;
+  text-decoration: underline !important;
+}
+
+.flash.error a,
+.error a,
+.caution a {
+  color: var(--pc-br-ink) !important;
+}
+
+table,
+th,
+td,
+caption {
+  color: var(--pc-ink) !important;
+  border-color: var(--pc-line) !important;
+  background-color: transparent !important;
+}
+
+thead th,
+table th {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+}
+
+tr:nth-child(even) td {
+  background: var(--pc-wash) !important;
+}
+
+.module,
+.splash .module,
+.region,
+.home .module {
+  background-color: var(--pc-paper) !important;
+  border-color: var(--pc-line) !important;
+  color: var(--pc-ink) !important;
+}
+
+span.symbol,
+.question {
+  color: var(--pc-rose) !important;
+}
+
+.toggled form,
+.dynamic form,
+.secondary,
+.qtip-content,
+.modal {
+  background: var(--pc-paper) !important;
+  color: var(--pc-ink) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 6px !important;
+}
+
+.landmark,
+.landmark.heading,
+p.message,
+.message {
+  color: var(--pc-soft) !important;
+}
+
+/* =====================================================================
+   ORNAMENTS: pearl strands, ribbon labels, fleurons, hairline dividers
+   ===================================================================== */
+
+/* pearl strands down both sides of the reading card */
+
+#workskin {
+  background-image: radial-gradient(circle at 40% 38%, var(--pc-pearl) 0px, var(--pc-pearl) 1.6px, var(--pc-pearl-edge) 3px, transparent 3.6px), radial-gradient(circle at 40% 38%, var(--pc-pearl) 0px, var(--pc-pearl) 1.6px, var(--pc-pearl-edge) 3px, transparent 3.6px), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px), linear-gradient(180deg, var(--pc-glow), transparent 30%) !important;
+  background-size: 8px 9px, 8px 9px, auto, auto !important;
+  background-position: 17px 22px, right 17px top 22px, 0 0, 0 0 !important;
+  background-repeat: repeat-y, repeat-y, repeat, no-repeat !important;
+  position: relative;
+}
+
+/* fleuron above the work title, between two hairlines */
+
+#workskin .preface.group:first-child::before,
+#workskin > .preface::before {
+  content: "❦";
+  display: block;
+  width: 14em;
+  margin: 0 auto 0.4em;
+  text-align: center;
+  color: var(--pc-rose);
+  font-size: 1.35em;
+  line-height: 1;
+  background-image: linear-gradient(90deg, transparent, var(--pc-rule) 30%, var(--pc-rule) 42%, transparent 43%, transparent 57%, var(--pc-rule) 58%, var(--pc-rule) 70%, transparent);
+  background-size: 100% 1px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#workskin .preface h3.byline.heading::after {
+  content: "✦";
+  display: block;
+  margin-top: 0.7em;
+  color: var(--pc-rose);
+  font-style: normal;
+  font-size: 0.7em;
+  letter-spacing: 0;
+}
+
+/* summary and notes headings become "✧ SUMMARY ✧" between hairlines */
+
+#workskin .summary h3.heading,
+#workskin .notes h3.heading,
+#workskin .end.notes h3.heading {
+  font-size: 0 !important;
+  margin: 0 0 0.7em !important;
+}
+
+#workskin .summary h3.heading::before,
+#workskin .notes h3.heading::before,
+#workskin .end.notes h3.heading::before {
+  display: block;
+  width: 15em;
+  margin: 0 auto;
+  font-size: 11px;
+  line-height: 1.6;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--pc-rose);
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif;
+  background-image: linear-gradient(90deg, transparent, var(--pc-rule) 25%, transparent 28%, transparent 72%, var(--pc-rule) 75%, transparent);
+  background-size: 100% 1px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#workskin .summary h3.heading::before {
+  content: "✧  summary  ✧";
+}
+
+#workskin .notes h3.heading::before {
+  content: "✧  notes  ✧";
+}
+
+#workskin .end.notes h3.heading::before {
+  content: "✧  end notes  ✧";
+}
+
+/* chapter title: fleuron underneath */
+
+#chapters h3.title::after {
+  content: "❦";
+  width: 9em;
+  height: auto;
+  margin: 0.5em auto 0;
+  font-size: 0.55em;
+  line-height: 1;
+  color: var(--pc-rose);
+  background-image: linear-gradient(90deg, transparent, var(--pc-rule) 30%, transparent 44%, transparent 56%, var(--pc-rule) 70%, transparent);
+  background-size: 100% 1px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* tag box: centered, every section under a pink ribbon */
+
+dl.work.meta {
+  text-align: center;
+  padding: 1.4em 1.4em 1em !important;
+}
+
+dl.work.meta > dt,
+dl.work.meta > dd {
+  float: none !important;
+  width: auto !important;
+  clear: none !important;
+  display: block !important;
+  text-align: center !important;
+}
+
+dl.work.meta > dd {
+  margin: 0.35em 0 1.1em !important;
+  line-height: 1.75;
+}
+
+dl.work.meta > dt {
+  margin: 0.4em auto 0 !important;
+  background-image: linear-gradient(90deg, transparent, var(--pc-rule) 15%, var(--pc-rule) 85%, transparent);
+  background-size: 100% 1px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+dl.work.meta > dt.rating,
+dl.work.meta > dt.warning,
+dl.work.meta > dt.category,
+dl.work.meta > dt.fandom,
+dl.work.meta > dt.relationship,
+dl.work.meta > dt.character,
+dl.work.meta > dt.freeform,
+dl.work.meta > dt.language,
+dl.work.meta > dt.series,
+dl.work.meta > dt.collections,
+dl.work.meta > dt.stats {
+  font-size: 0 !important;
+}
+
+dl.work.meta > dt::before {
+  display: inline-block;
+  font-size: 10.5px;
+  line-height: 1;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif;
+  font-style: normal;
+  color: var(--pc-pk-ink);
+  background: var(--pc-pk);
+  border: 1px solid var(--pc-pk-ink);
+  border-radius: 2px;
+  padding: 0.55em 1.2em 0.55em 1.5em;
+  box-shadow: inset 0 0 0 2px var(--pc-pk), inset 0 0 0 3px var(--pc-rule), 0 0 0 3px var(--pc-paper), 0 3px 8px -4px var(--pc-shadow);
+}
+
+dl.work.meta > dt.rating::before { content: "rating"; }
+dl.work.meta > dt.warning::before { content: "warnings"; }
+dl.work.meta > dt.category::before { content: "category"; }
+dl.work.meta > dt.fandom::before { content: "fandom"; }
+dl.work.meta > dt.relationship::before { content: "ships"; }
+dl.work.meta > dt.character::before { content: "characters"; }
+dl.work.meta > dt.freeform::before { content: "tags"; }
+dl.work.meta > dt.language::before { content: "language"; }
+dl.work.meta > dt.series::before { content: "series"; }
+dl.work.meta > dt.collections::before { content: "collections"; }
+dl.work.meta > dt.stats::before { content: "stats"; }
+
+dl.work.meta > dt.relationship::before,
+dl.work.meta > dt.freeform::before,
+dl.work.meta > dt.language::before {
+  background: var(--pc-br);
+  color: var(--pc-br-ink);
+  border-color: var(--pc-br-ink);
+  box-shadow: inset 0 0 0 2px var(--pc-br), inset 0 0 0 3px var(--pc-rule), 0 0 0 3px var(--pc-paper), 0 3px 8px -4px var(--pc-shadow);
+}
+
+dl.work.meta > dd .commas li::after {
+  content: "  ·  ";
+  color: var(--pc-rose);
+}
+
+dl.work.meta > dd .commas li:last-child::after {
+  content: none;
+}
+
+dl.work.meta > dd.relationship a.tag {
+  color: var(--pc-rose) !important;
+}
+
+dl.work.meta > dd.warning a.tag,
+dl.work.meta > dd.rating a.tag {
+  font-style: normal;
+  letter-spacing: 0.06em;
+}
+
+dl.work.meta dl.stats {
+  justify-content: center;
+  text-align: center;
+}
+
+/* work blurbs: a fleuron sitting on the top edge */
+
+li.blurb {
+  position: relative;
+  margin-top: 1.8em !important;
+}
+
+li.blurb::before {
+  content: "❦";
+  position: absolute;
+  top: -0.75em;
+  left: 50%;
+  transform: translatex(-50%);
+  padding: 0 0.5em;
+  background: var(--pc-page);
+  color: var(--pc-rose);
+  font-size: 1.05em;
+  line-height: 1.4;
+}
+
+/* kudos and comments heading row */
+
+#feedback h3.heading,
+#comments_placeholder h3.heading {
+  text-align: center;
+  text-transform: lowercase;
+  color: var(--pc-rose) !important;
+}
+
+/* nav, action links and headings in small capitals */
+
+#header .primary a,
+#header .primary .current,
+.actions a,
+.action,
+input[type="submit"],
+button {
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+}
+
+#header .primary a {
+  font-style: normal;
+  letter-spacing: 0.12em;
+}
+
+/* a band of fleurons under the header */
+
+#header {
+  position: relative;
+  padding-bottom: 1.6em !important;
+}
+
+#header::after {
+  content: "✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦  ❦  ✦";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.35em;
+  overflow: hidden;
+  white-space: pre;
+  text-align: center;
+  color: var(--pc-rose);
+  font-size: 0.8em;
+  line-height: 1;
+  opacity: 0.75;
+}
+
+/* page headings get a dotted hairline underneath */
+
+#main > h2.heading,
+.splash .module > h3.heading {
+  padding-bottom: 0.35em;
+  background-image: radial-gradient(circle, var(--pc-rose) 0px, var(--pc-rose) 0.8px, transparent 1.2px);
+  background-size: 6px 3px;
+  background-position: left bottom;
+  background-repeat: repeat-x;
+}
+
+/* dashboard sidebar becomes a framed card with fleurons in the corners */
+
+#dashboard {
+  background-color: var(--pc-paper) !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  border: 1px solid var(--pc-rule) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 0 0 5px var(--pc-paper), inset 0 0 0 6px var(--pc-faint), 0 12px 26px -18px var(--pc-shadow) !important;
+  padding: 1.2em 0.9em !important;
+  position: relative;
+}
+
+#dashboard::before,
+#dashboard::after {
+  content: "❦";
+  position: absolute;
+  color: var(--pc-rose);
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+#dashboard::before {
+  top: 0.5em;
+  left: 0.6em;
+  transform: rotate(-45deg);
+}
+
+#dashboard::after {
+  bottom: 0.5em;
+  right: 0.6em;
+  transform: rotate(135deg);
+}
+
+/* user page name */
+
+.user.home .primary.header h2.heading,
+#main .header h2.heading {
+  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif;
+}
+
+/* =====================================================================
+   DRAWN ART (hosted on GitHub): crest, garland band, corner filigree,
+   pearl strands, ribbon banners, scroll dividers, music box
+   ===================================================================== */
+
+#header .heading {
+  padding: 0.8em 0 0.2em !important;
+}
+
+#header .heading a {
+  display: block !important;
+  width: 19em !important;
+  max-width: 88% !important;
+  height: 11em !important;
+  margin: 0 auto !important;
+  background-color: transparent !important;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  color: transparent !important;
+  font-size: 1em !important;
+  overflow: hidden;
+  text-indent: -999px;
+}
+
+#header .heading a:hover {
+  background-color: transparent !important;
+}
+
+#header .heading sup,
+#header .heading img,
+#header .logo {
+  display: none !important;
+}
+
+#header::after {
+  content: "" !important;
+  height: 18px;
+  bottom: 0.2em !important;
+  opacity: 1 !important;
+  background-size: 60px 18px !important;
+  background-repeat: repeat-x !important;
+  background-position: center !important;
+}
+
+#workskin {
+  background-size: 92px 92px, 92px 92px, 92px 92px, 92px 92px, 12px 40px, 12px 40px, auto !important;
+  background-position: left 8px top 8px, right 8px top 8px, left 8px bottom 8px, right 8px bottom 8px, left 14px top 0, right 14px top 0, 0 0 !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat-y, repeat-y, repeat !important;
+  padding: 4.2em 2.6em 9em !important;
+  box-shadow: inset 0 0 0 4px var(--pc-paper), inset 0 0 0 5px var(--pc-faint), 0 0 0 6px var(--pc-page), 0 0 0 7px var(--pc-rule), 0 28px 50px -30px var(--pc-shadow) !important;
+}
+
+#workskin::after {
+  content: "";
+  display: block;
+  width: 7em;
+  height: 6.6em;
+  margin: 2.4em auto -6em;
+  background-size: contain;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+li.blurb,
+#dashboard {
+  background-size: 56px 56px, 56px 56px, 56px 56px, 56px 56px, auto !important;
+  background-position: left 6px top 6px, right 6px top 6px, left 6px bottom 6px, right 6px bottom 6px, 0 0 !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat !important;
+  padding: 1.6em 2.4em !important;
+}
+
+li.blurb:nth-of-type(even) {
+  background-size: 56px 56px, 56px 56px, 56px 56px, 56px 56px, auto !important;
+}
+
+li.blurb::before,
+#dashboard::before,
+#dashboard::after {
+  content: none !important;
+}
+
+/* dividers: drawn scrollwork with a bow */
+
+#workskin .preface h3.byline.heading::after,
+#chapters h3.title::after {
+  content: "" !important;
+  display: block !important;
+  width: 15em !important;
+  max-width: 90% !important;
+  height: 1.9em !important;
+  margin: 0.8em auto 0 !important;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+#chapters h3.title::after {
+  font-size: 0.6em;
+}
+
+#chapters .userstuff hr,
+#workskin .userstuff hr {
+  width: 15em !important;
+  max-width: 80% !important;
+  height: 1.9em !important;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+#chapters .userstuff hr::after,
+#workskin .userstuff hr::after {
+  content: none !important;
+}
+
+/* tag box: drawn ribbon banners, tags spaced out like a program */
+
+dl.work.meta {
+  padding: 2em 1.4em 1.4em !important;
+}
+
+dl.work.meta > dt {
+  background-image: none !important;
+  margin: 0.8em auto 0.1em !important;
+}
+
+dl.work.meta > dt::before {
+  display: inline-block !important;
+  min-width: 12.5em;
+  padding: 0.95em 2.4em 1em !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  color: var(--pc-ink) !important;
+  font-size: 10.5px !important;
+  letter-spacing: 0.3em !important;
+}
+
+dl.work.meta > dd {
+  margin: 0.2em 0 1em !important;
+}
+
+dl.work.meta > dd .commas li,
+dl.work.meta > dd ul li {
+  display: inline-block !important;
+  margin: 0.15em 0.75em !important;
+}
+
+dl.work.meta > dd .commas li::after,
+dl.work.meta > dd .commas li:last-child::after {
+  content: none !important;
+}
+
+dl.work.meta > dd a.tag,
+dl.work.meta > dd a {
+  text-decoration: none !important;
+  font-style: normal !important;
+  letter-spacing: 0.03em;
+}
+
+dl.work.meta > dd.rating a.tag,
+dl.work.meta > dd.warning a.tag,
+dl.work.meta > dd.category a.tag {
+  font-style: italic !important;
+  letter-spacing: 0.02em !important;
+  color: var(--pc-rose) !important;
+}
+
+dl.work.meta > dd.relationship li {
+  display: block !important;
+}
+
+dl.work.meta > dd.fandom a.tag {
+  font-family: "Didot", "Bodoni 72", Georgia, serif !important;
+  font-size: 1.1em;
+}
+
+.blurb ul.tags a.tag {
+  text-decoration: none !important;
+}
+
+.blurb ul.tags li {
+  margin-right: 0.35em;
+}
+
+/* the drawn pieces, brown ink for light mode */
+
+#header .heading a {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/crest-cocoa.png") !important;
+}
+
+#header::after {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/band-cocoa.png") !important;
+}
+
+#workskin {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+}
+
+li.blurb,
+#dashboard {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+}
+
+dl.work.meta > dt::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/ribbon-cocoa.png") !important;
+}
+
+#workskin .preface h3.byline.heading::after,
+#chapters h3.title::after,
+#chapters .userstuff hr,
+#workskin .userstuff hr {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/divider-cocoa.png") !important;
+}
+
+#workskin::after {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/musicbox-cocoa.png") !important;
+}
