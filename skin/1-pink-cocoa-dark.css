@@ -50,9 +50,6 @@ html:root #dashboard {
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
-html:root dl.work.meta > dt::before {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/ribbon-pink.png") !important;
-}
 
 html:root #workskin .preface h3.byline.heading::after,
 html:root #chapters h3.title::after,
