@@ -2387,3 +2387,33 @@ html body dl.stats {
   background-repeat: no-repeat, no-repeat !important;
   background-position: left top, right bottom !important;
 }
+
+/* sweets: a cupcake beside Find your favorites, a tiered cake beside the favorites list */
+
+html body .splash .favorite h3.heading::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cupcakeicon-cocoa.png") !important;
+}
+
+html body .splash .favorite {
+  position: relative;
+  min-height: 150px;
+}
+
+html body .splash .favorite ul,
+html body .splash .favorite p,
+html body .splash .favorite ol {
+  padding-right: 96px !important;
+}
+
+html body .splash .favorite::after {
+  content: "";
+  position: absolute;
+  right: 0.4em;
+  bottom: 0.4em;
+  width: 86px;
+  height: 100px;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-cocoa.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+}

@@ -88,3 +88,11 @@ html:root li.blurb .header h4.heading > a:first-child::after {
 html:root dl.stats {
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-pink.png") !important;
 }
+
+html:root .splash .favorite h3.heading::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cupcakeicon-pink.png") !important;
+}
+
+html:root .splash .favorite::after {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-pink.png");
+}
