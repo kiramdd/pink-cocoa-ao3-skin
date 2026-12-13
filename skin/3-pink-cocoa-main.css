@@ -1900,17 +1900,6 @@ li.comment .icon,
   outline: 0 !important;
 }
 
-/* greeting pills: brown words on pink so they read */
-
-#header #greeting ul.user > li > a,
-#header ul.user > li > a,
-#greeting .user a.dropdown-toggle {
-  color: var(--pc-pk-ink) !important;
-}
-
-#header ul.user > li > a:hover {
-  color: var(--pc-br-ink) !important;
-}
 
 /* =====================================================================
    PLAIN LINKS, NO PILLS (matches Kira's example skins, Dec 13)
@@ -2291,4 +2280,19 @@ html body li.blurb dl.stats dd {
 
 html body li.blurb dl.stats dd {
   margin-right: 1em !important;
+}
+
+html body #header li.search,
+html body #header #search fieldset,
+html body #header .search fieldset,
+html body #header #search p,
+html body #header #search .search {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+html body #header #greeting a.dropdown-toggle,
+html body #greeting .user a {
+  color: var(--pc-rose) !important;
 }
