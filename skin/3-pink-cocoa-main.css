@@ -1911,3 +1911,384 @@ li.comment .icon,
 #header ul.user > li > a:hover {
   color: var(--pc-br-ink) !important;
 }
+
+/* =====================================================================
+   PLAIN LINKS, NO PILLS (matches Kira's example skins, Dec 13)
+   every button, menu, tab and page number is small-caps words
+   ===================================================================== */
+
+html body .actions a,
+html body .actions a:link,
+html body .actions a:visited,
+html body .action,
+html body .action:link,
+html body .actions button,
+html body .actions input,
+html body .actions label,
+html body input[type="submit"],
+html body input[type="button"],
+html body button,
+html body .navigation .current,
+html body .actions .current,
+html body #header .primary a,
+html body #header .primary .current,
+html body #header ul.user > li > a,
+html body ol.pagination a,
+html body ol.pagination span,
+html body .pagination a,
+html body .pagination span,
+html body #dashboard a,
+html body #dashboard .current,
+html body #footer .actions a,
+html body #footer button,
+html body #footer input[type="submit"] {
+  background: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: 0;
+  color: var(--pc-rose) !important;
+  padding: 0.15em 0.45em !important;
+  margin: 0.1em 0.2em !important;
+  height: auto !important;
+  min-height: 0 !important;
+  line-height: 1.4 !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  font-variant: small-caps;
+  letter-spacing: 0.1em !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+}
+
+html body .actions a:hover,
+html body .actions a:focus,
+html body .action:hover,
+html body .actions button:hover,
+html body input[type="submit"]:hover,
+html body button:hover,
+html body #header .primary a:hover,
+html body #header .primary li:hover > a,
+html body #header ul.user > li > a:hover,
+html body .pagination a:hover,
+html body #dashboard a:hover,
+html body #footer .actions a:hover {
+  background: transparent !important;
+  color: var(--pc-ink) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-decoration: underline !important;
+  text-decoration-color: var(--pc-rule) !important;
+}
+
+/* the page you're on: underlined with a little rose line */
+
+html body .navigation .current,
+html body .actions .current,
+html body ol.pagination .current,
+html body ol.pagination span.current,
+html body #dashboard .current,
+html body #dashboard span.current {
+  color: var(--pc-ink) !important;
+  border-bottom: 1px solid var(--pc-rose) !important;
+  padding-bottom: 0.05em !important;
+}
+
+html body #dashboard .current::after {
+  content: " ❦";
+  color: var(--pc-rose);
+}
+
+/* footer words stay italic and quiet */
+
+html body #footer .actions a,
+html body #footer ul a {
+  color: var(--pc-soft) !important;
+  font-variant: normal;
+  font-style: italic !important;
+  letter-spacing: 0.02em !important;
+  padding: 0.1em 0 !important;
+  margin: 0 !important;
+}
+
+/* header: no box around the menu, a sparkle row, plain search line */
+
+html body #header .primary,
+html body #header ul.primary {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  text-align: center !important;
+  float: none !important;
+  width: auto !important;
+  margin: 0.2em 0.5em 0.4em !important;
+  padding: 0 !important;
+}
+
+html body #header ul.primary > li {
+  float: none !important;
+  display: inline-block !important;
+}
+
+html body #header ul.primary li.search {
+  display: block !important;
+  margin: 0.2em auto 0 !important;
+}
+
+html body #header #search,
+html body #header form.search {
+  float: none !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+}
+
+html body #header #search .text,
+html body #header input[type="text"] {
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--pc-rule) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: var(--pc-ink) !important;
+  width: 11em !important;
+  padding: 0.2em 0.4em !important;
+}
+
+html body #header #greeting {
+  float: none !important;
+  width: auto !important;
+  text-align: center !important;
+  margin: 0.1em 0.5em 0 !important;
+}
+
+html body #header ul.user {
+  float: none !important;
+  text-align: center !important;
+}
+
+html body #header ul.user > li {
+  float: none !important;
+  display: inline-block !important;
+}
+
+html body #header ul.user::before {
+  content: "✧  ✦  ✧";
+  display: block;
+  color: var(--pc-rose);
+  font-size: 0.8em;
+  letter-spacing: 0.5em;
+  margin: 0 0 0.2em;
+}
+
+/* dashboard menu flows in rows like a card, not a stack */
+
+html body #dashboard ul {
+  text-align: center !important;
+  padding: 0.5em 0.3em !important;
+}
+
+html body #dashboard ul li {
+  display: inline-block !important;
+  float: none !important;
+  width: auto !important;
+}
+
+html body #dashboard a,
+html body #dashboard .current {
+  display: inline-block !important;
+  font-style: normal !important;
+}
+
+/* site news banner close: a plain little x */
+
+html body #admin-banner button,
+html body .announcement button,
+html body #admin-banner button span {
+  color: var(--pc-pk-ink) !important;
+  font-size: 1.3em !important;
+  font-variant: normal;
+}
+
+/* =====================================================================
+   STORY CARDS IN LISTS: centered, words not icons, fleuron group titles
+   ===================================================================== */
+
+html body li.blurb {
+  text-align: center !important;
+}
+
+html body li.blurb .header.module,
+html body li.blurb .header {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  min-height: 0 !important;
+  padding: 0 !important;
+}
+
+html body li.blurb .header .heading,
+html body li.blurb h4.heading {
+  order: 1;
+  margin: 0.2em 2em 0 !important;
+  text-align: center !important;
+  font-size: 1.2em !important;
+}
+
+html body li.blurb p.datetime {
+  order: 2;
+  position: static !important;
+  float: none !important;
+  margin: 0.15em 0 0.4em !important;
+  font-size: 0.75em !important;
+  letter-spacing: 0.15em;
+  color: var(--pc-soft) !important;
+}
+
+html body li.blurb ul.required-tags {
+  order: 3;
+  text-align: center !important;
+  margin: 0 0 0.4em !important;
+}
+
+html body li.blurb h5.fandoms {
+  order: 4;
+  margin: 0.1em 0 0.3em !important;
+  text-align: center !important;
+}
+
+html body .blurb ul.required-tags li::before {
+  content: none !important;
+}
+
+html body .blurb ul.required-tags li + li::before {
+  content: "◆" !important;
+  color: var(--pc-rose);
+  font-size: 0.55em;
+  margin-right: 0.9em;
+  vertical-align: middle;
+}
+
+html body .blurb ul.required-tags li {
+  margin: 0 0.45em 0.2em 0 !important;
+}
+
+html body .blurb ul.required-tags .text {
+  font-style: italic !important;
+  font-variant: normal;
+  letter-spacing: 0.02em;
+  color: var(--pc-soft) !important;
+  font-size: 0.85em !important;
+}
+
+html body li.blurb ul.tags {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center !important;
+  margin: 0.3em 0.5em 0.6em !important;
+  padding: 0 !important;
+}
+
+html body li.blurb ul.tags li {
+  display: inline-block !important;
+  margin: 0.1em 0.55em !important;
+}
+
+html body li.blurb ul.tags li::after,
+html body li.blurb .commas li::after {
+  content: none !important;
+}
+
+html body li.blurb ul.tags li.warnings a.tag,
+html body li.blurb li.warnings a.tag,
+html body li.blurb li.warnings strong {
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: 0.02em !important;
+  font-size: 1em !important;
+  font-style: normal !important;
+  color: var(--pc-ink) !important;
+}
+
+html body li.blurb ul.tags li.warnings:first-child,
+html body li.blurb ul.tags li.warnings + li.relationships,
+html body li.blurb ul.tags li.relationships:first-child,
+html body li.blurb ul.tags li.relationships + li.characters,
+html body li.blurb ul.tags li.warnings + li.characters,
+html body li.blurb ul.tags li.characters:first-child,
+html body li.blurb ul.tags li.characters + li.freeforms,
+html body li.blurb ul.tags li.relationships + li.freeforms,
+html body li.blurb ul.tags li.warnings + li.freeforms,
+html body li.blurb ul.tags li.freeforms:first-child {
+  flex-basis: 100%;
+}
+
+html body li.blurb ul.tags li.warnings:first-child::before,
+html body li.blurb ul.tags li.warnings + li.relationships::before,
+html body li.blurb ul.tags li.relationships:first-child::before,
+html body li.blurb ul.tags li.relationships + li.characters::before,
+html body li.blurb ul.tags li.warnings + li.characters::before,
+html body li.blurb ul.tags li.characters:first-child::before,
+html body li.blurb ul.tags li.characters + li.freeforms::before,
+html body li.blurb ul.tags li.relationships + li.freeforms::before,
+html body li.blurb ul.tags li.warnings + li.freeforms::before,
+html body li.blurb ul.tags li.freeforms:first-child::before {
+  display: block;
+  margin: 0.55em 0 0.15em;
+  color: var(--pc-rose);
+  font-variant: small-caps;
+  font-style: normal;
+  letter-spacing: 0.12em;
+  font-size: 0.95em;
+}
+
+html body li.blurb ul.tags li.warnings:first-child::before {
+  content: "❧ Warnings ☙";
+}
+
+html body li.blurb ul.tags li.warnings + li.relationships::before,
+html body li.blurb ul.tags li.relationships:first-child::before {
+  content: "❧ Ships ☙";
+}
+
+html body li.blurb ul.tags li.relationships + li.characters::before,
+html body li.blurb ul.tags li.warnings + li.characters::before,
+html body li.blurb ul.tags li.characters:first-child::before {
+  content: "❧ Characters ☙";
+}
+
+html body li.blurb ul.tags li.characters + li.freeforms::before,
+html body li.blurb ul.tags li.relationships + li.freeforms::before,
+html body li.blurb ul.tags li.warnings + li.freeforms::before,
+html body li.blurb ul.tags li.freeforms:first-child::before {
+  content: "❧ Tags ☙";
+}
+
+html body li.blurb blockquote.summary {
+  text-align: left !important;
+  margin: 0.6em 0.4em !important;
+}
+
+html body li.blurb dl.stats {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center !important;
+  float: none !important;
+}
+
+html body li.blurb dl.stats dt,
+html body li.blurb dl.stats dd {
+  float: none !important;
+  display: inline-block !important;
+}
+
+html body li.blurb dl.stats dd {
+  margin-right: 1em !important;
+}
