@@ -1507,3 +1507,13 @@ html body dl.work.meta > dd.category a.tag {
 html body dl.work.meta > dd.relationship li {
   display: block !important;
 }
+
+/* the chapter text sits straight on the card, with no second panel behind it */
+
+#chapters .userstuff,
+#chapters .userstuff.module,
+#workskin .chapter .module {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
