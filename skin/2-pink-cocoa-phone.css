@@ -132,7 +132,8 @@ html body #header #search {
 
 /* blurbs on a phone: room for the corner art so the stats never sit on it */
 
-html body li.blurb {
+html body li.blurb,
+html body .index li.blurb {
   background-size: 34px 34px, 34px 34px, 34px 34px, 34px 34px, auto !important;
   padding: 1.1em 1.3em 2em !important;
 }
@@ -149,6 +150,7 @@ html body #footer ul.navigation > li.module,
 html body #footer li.module.group {
   float: left !important;
   width: 46% !important;
+  max-width: none !important;
   margin: 0 2% 1em !important;
   box-sizing: border-box;
 }
