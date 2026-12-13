@@ -34,20 +34,20 @@ html:root {
 /* the drawn pieces, pink ink for dark mode */
 
 html:root #header .heading a {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/crest-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-crest-pink.png") !important;
 }
 
 html:root #header::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/band-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-band-pink.png") !important;
 }
 
 html:root #workskin {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-br-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-side-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-side-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
 html:root li.blurb,
 html:root #dashboard {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
 
@@ -55,9 +55,20 @@ html:root #workskin .preface h3.byline.heading::after,
 html:root #chapters h3.title::after,
 html:root #chapters .userstuff hr,
 html:root #workskin .userstuff hr {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/divider-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-divider-pink.png") !important;
 }
 
 html:root #workskin::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/musicbox-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/stilllife-pink.png") !important;
+}
+
+html:root #main.splash .module > h3.heading::before,
+html:root .splash .module h3.heading::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/glassicon-pink.png");
+}
+
+html:root #workskin .summary h3.heading,
+html:root #workskin .notes h3.heading,
+html:root #workskin .end.notes h3.heading {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/coupeicon-pink.png") !important;
 }

@@ -1280,7 +1280,7 @@ button {
   height: 18px;
   bottom: 0.2em !important;
   opacity: 1 !important;
-  background-size: 60px 18px !important;
+  background-size: 80px 18px !important;
   background-repeat: repeat-x !important;
   background-position: center !important;
 }
@@ -1432,20 +1432,20 @@ dl.work.meta > dd.fandom a.tag {
 /* the drawn pieces, brown ink for light mode */
 
 #header .heading a {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/crest-cocoa.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-crest-cocoa.png") !important;
 }
 
 #header::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/band-cocoa.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-band-cocoa.png") !important;
 }
 
 #workskin {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-br-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-side-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-side-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
 li.blurb,
 #dashboard {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
 
@@ -1453,11 +1453,11 @@ li.blurb,
 #chapters h3.title::after,
 #chapters .userstuff hr,
 #workskin .userstuff hr {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/divider-cocoa.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-divider-cocoa.png") !important;
 }
 
 #workskin::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/musicbox-cocoa.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/stilllife-cocoa.png") !important;
 }
 
 /* tag box: fleuron headings */
@@ -2310,6 +2310,31 @@ html body #chapters .preface.group:first-child::before {
   display: none !important;
 }
 
+/* little glasses: a wine glass beside home headings, a coupe over summary and notes */
+
+#main.splash .module > h3.heading::before,
+.splash .module h3.heading::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1.8em;
+  margin: 0 0.4em -0.25em 0;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/glassicon-cocoa.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+}
+
+#workskin .summary h3.heading,
+#workskin .notes h3.heading,
+#workskin .end.notes h3.heading {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/coupeicon-cocoa.png") !important;
+  background-size: auto 26px !important;
+  background-repeat: no-repeat !important;
+  background-position: center top !important;
+  padding-top: 32px !important;
+}
+
 
 /* ---------- dark cocoa colors ---------- */
 
@@ -2345,20 +2370,20 @@ html:root {
 /* the drawn pieces, pink ink for dark mode */
 
 html:root #header .heading a {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/crest-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-crest-pink.png") !important;
 }
 
 html:root #header::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/band-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-band-pink.png") !important;
 }
 
 html:root #workskin {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/side-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-br-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-side-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-side-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
 html:root li.blurb,
 html:root #dashboard {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/corner-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-tr-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-corner-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
 }
 
 
@@ -2366,11 +2391,22 @@ html:root #workskin .preface h3.byline.heading::after,
 html:root #chapters h3.title::after,
 html:root #chapters .userstuff hr,
 html:root #workskin .userstuff hr {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/divider-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-divider-pink.png") !important;
 }
 
 html:root #workskin::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/musicbox-pink.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/stilllife-pink.png") !important;
+}
+
+html:root #main.splash .module > h3.heading::before,
+html:root .splash .module h3.heading::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/glassicon-pink.png");
+}
+
+html:root #workskin .summary h3.heading,
+html:root #workskin .notes h3.heading,
+html:root #workskin .end.notes h3.heading {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/coupeicon-pink.png") !important;
 }
 
 /* =====================================================================
