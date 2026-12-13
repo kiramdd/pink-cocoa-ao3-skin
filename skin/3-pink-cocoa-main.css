@@ -1438,7 +1438,7 @@ dl.work.meta > dd.fandom a.tag {
 }
 
 #header::after {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/rose-band-cocoa.png") !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/roserow-cocoa.png") !important;
 }
 
 #workskin {
@@ -2321,7 +2321,7 @@ html body #chapters .preface.group:first-child::before {
   width: 1em;
   height: 1.8em;
   margin: 0 0.4em -0.25em 0;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/glassicon-cocoa.png");
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/martiniicon-cocoa.png");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center bottom;
@@ -2335,4 +2335,55 @@ html body #chapters .preface.group:first-child::before {
   background-repeat: no-repeat !important;
   background-position: center top !important;
   padding-top: 32px !important;
+}
+
+/* table pieces: solid rose row under the header, a still life in the tag box,
+   silverware and a coupe either side of each story title, flourishes round the stats */
+
+html body #header::after {
+  height: 20px !important;
+  background-size: 64px 20px !important;
+}
+
+html body dl.work.meta::after {
+  content: "";
+  display: block;
+  clear: both;
+  width: 132px;
+  height: 99px;
+  margin: 1.2em auto 0;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+}
+
+html body li.blurb .header h4.heading::before,
+html body li.blurb .header h4.heading::after {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 32px;
+  vertical-align: middle;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+html body li.blurb .header h4.heading::before {
+  margin-right: 0.5em;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/silverware-cocoa.png");
+}
+
+html body li.blurb .header h4.heading::after {
+  margin-left: 0.5em;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/coupeicon-cocoa.png");
+}
+
+html body dl.stats {
+  padding: 0.7em 1.8em !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png") !important;
+  background-size: 46px 26px, 46px 26px !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-position: left top, right bottom !important;
 }
