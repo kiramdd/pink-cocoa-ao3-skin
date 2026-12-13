@@ -2345,18 +2345,6 @@ html body #header::after {
   background-size: 64px 20px !important;
 }
 
-html body dl.work.meta::after {
-  content: "";
-  display: block;
-  clear: both;
-  width: 132px;
-  height: 99px;
-  margin: 1.2em auto 0;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center bottom;
-}
 
 html body li.blurb .header h4.heading > a:first-child::before,
 html body li.blurb .header h4.heading > a:first-child::after {
@@ -2380,13 +2368,6 @@ html body li.blurb .header h4.heading > a:first-child::after {
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/coupeicon-cocoa.png");
 }
 
-html body dl.stats {
-  padding: 0.7em 1.8em !important;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png") !important;
-  background-size: 46px 26px, 46px 26px !important;
-  background-repeat: no-repeat, no-repeat !important;
-  background-position: left top, right bottom !important;
-}
 
 /* sweets: a cupcake beside Find your favorites, a tiered cake beside the favorites list */
 
@@ -2416,4 +2397,33 @@ html body .splash .favorite::after {
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center bottom;
+}
+
+/* tag box art printed onto the box: a faint still life low on the right,
+   flourishes tucked into the bottom corners round the stats */
+
+html body dl.work.meta {
+  padding-bottom: 2.6em !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-faint-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-size: 150px 112px, 58px 33px, 58px 33px, auto !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, repeat !important;
+  background-position: right 14px bottom 70px, left 12px bottom 12px, right 12px bottom 12px, left top !important;
+}
+
+html body dl.work.meta dl.stats {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center !important;
+  float: none !important;
+}
+
+html body dl.work.meta dl.stats dt,
+html body dl.work.meta dl.stats dd {
+  float: none !important;
+  display: inline-block !important;
+}
+
+html body dl.work.meta dl.stats dd {
+  margin-right: 1em !important;
 }
