@@ -1758,3 +1758,137 @@ textarea {
   border: 1px solid var(--pc-rule) !important;
   border-radius: 3px !important;
 }
+
+/* buttons size to their words (AO3 gives them a fixed short height) */
+
+.actions a,
+.actions a:link,
+.actions a:visited,
+.action,
+.actions button,
+.actions input,
+.actions label,
+input[type="submit"],
+button,
+.current {
+  height: auto !important;
+  min-height: 0;
+  line-height: 1.35 !important;
+}
+
+/* header dropdown menus (Fandoms, Browse, About, your name): plain rows, no pills */
+
+#header .dropdown .menu,
+#header ul.menu {
+  padding: 0.4em 0 !important;
+}
+
+#header .dropdown .menu a,
+#header .dropdown .menu a:link,
+#header .dropdown .menu a:visited,
+#header ul.menu a {
+  display: block !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-align: left !important;
+  padding: 0.45em 1.1em !important;
+  margin: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  letter-spacing: 0.04em !important;
+  font-style: italic;
+  color: var(--pc-ink) !important;
+}
+
+#header .dropdown .menu a:hover,
+#header ul.menu a:hover {
+  background: var(--pc-pk) !important;
+  color: var(--pc-pk-ink) !important;
+}
+
+#header .dropdown .menu li {
+  border: 0 !important;
+  background: transparent !important;
+}
+
+/* no dark slab behind story titles in the list */
+
+li.blurb .header,
+li.blurb .header.module,
+.blurb .header .heading {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* no AO3 picture icons: rating, warning, category and status show as words */
+
+.blurb ul.required-tags {
+  position: static !important;
+  width: auto !important;
+  margin: 0 0 0.5em !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+.blurb ul.required-tags li,
+.blurb ul.required-tags li + li + li,
+.blurb ul.required-tags li + li + li + li {
+  position: static !important;
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 1.1em 0.2em 0 !important;
+}
+
+.blurb ul.required-tags li a,
+.blurb ul.required-tags li span {
+  display: inline !important;
+  width: auto !important;
+  height: auto !important;
+  background: none !important;
+  background-image: none !important;
+  padding: 0 !important;
+}
+
+.blurb ul.required-tags .text {
+  position: static !important;
+  display: inline !important;
+  width: auto !important;
+  height: auto !important;
+  overflow: visible !important;
+  clip: auto !important;
+  font-size: 0.78em !important;
+  line-height: 1.4 !important;
+  text-indent: 0 !important;
+  color: var(--pc-rose) !important;
+  font-variant: small-caps;
+  letter-spacing: 0.12em;
+  font-style: normal;
+}
+
+.blurb ul.required-tags li::before {
+  content: "❧ ";
+  color: var(--pc-soft);
+  font-size: 0.8em;
+}
+
+.blurb .header .heading,
+.blurb .header ul,
+.blurb h4.heading,
+.blurb h5.fandoms {
+  margin-left: 0 !important;
+}
+
+/* no placeholder pictures for people either */
+
+#greeting .icon,
+#header .icon,
+.comment .icon,
+li.comment .icon,
+.user .icon,
+.bookmark .user .icon,
+.blurb .icon {
+  display: none !important;
+}
