@@ -2402,10 +2402,10 @@ html body .splash .favorite::after {
 
 html body dl.work.meta {
   padding-bottom: 2.6em !important;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-faint-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
-  background-size: 150px 112px, 58px 33px, 58px 33px, auto !important;
-  background-repeat: no-repeat, no-repeat, no-repeat, repeat !important;
-  background-position: right 14px bottom 70px, left 12px bottom 12px, right 12px bottom 12px, left top !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-size: 58px 33px, 58px 33px, auto !important;
+  background-repeat: no-repeat, no-repeat, repeat !important;
+  background-position: left 12px bottom 12px, right 12px bottom 12px, left top !important;
 }
 
 html body dl.work.meta dl.stats {
@@ -2424,6 +2424,50 @@ html body dl.work.meta dl.stats dd {
 
 html body dl.work.meta dl.stats dd {
   margin-right: 1em !important;
+}
+
+/* the still life sits in the open space to the right of the Language heading */
+
+html body dl.work.meta > dd.language {
+  position: relative;
+}
+
+html body dl.work.meta > dd.language::after {
+  content: "";
+  position: absolute;
+  right: 0.2em;
+  bottom: -0.4em;
+  width: 104px;
+  height: 78px;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right bottom;
+}
+
+/* stats in the tag box: label and number kept together, two pairs a row */
+
+html body dl.work.meta dl.stats dt {
+  flex: 0 0 27%;
+  text-align: right !important;
+  margin: 0.25em 0 !important;
+  padding-right: 0.5em !important;
+  box-sizing: border-box;
+}
+
+html body dl.work.meta dl.stats dd {
+  flex: 0 0 23%;
+  text-align: left !important;
+  white-space: nowrap;
+  letter-spacing: 0.04em !important;
+  margin: 0.25em 0 !important;
+  box-sizing: border-box;
+}
+
+html body dl.work.meta dl.stats {
+  max-width: 34em;
+  margin-left: auto !important;
+  margin-right: auto !important;
 }
 
 
@@ -2519,7 +2563,11 @@ html:root .splash .favorite::after {
 }
 
 html:root dl.work.meta {
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-faint-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-pink.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-pink.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+}
+
+html:root dl.work.meta > dd.language::after {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-pink.png");
 }
 
 /* =====================================================================
