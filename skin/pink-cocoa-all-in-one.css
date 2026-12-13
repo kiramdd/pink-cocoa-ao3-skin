@@ -2295,6 +2295,21 @@ html body #greeting .user a {
   color: var(--pc-rose) !important;
 }
 
+/* the fleuron line above the title sits dead center and only once */
+
+html body #workskin > .preface::before {
+  margin: 0 auto 0.7em !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
+
+html body #chapters .preface::before,
+html body #chapters .chapter .preface.group::before,
+html body #chapters .preface.group:first-child::before {
+  content: none !important;
+  display: none !important;
+}
+
 
 /* ---------- dark cocoa colors ---------- */
 
