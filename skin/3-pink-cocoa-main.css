@@ -45,7 +45,7 @@ body,
 
 body {
   background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -89,7 +89,7 @@ textarea:focus-visible {
 h1, h2, h3, h4, h5, h6,
 .heading {
   color: var(--pc-ink) !important;
-  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-weight: 400 !important;
 }
 
@@ -118,14 +118,14 @@ h2.heading {
 #header .heading a,
 #header .heading a:visited {
   color: var(--pc-rose) !important;
-  font-family: "Snell Roundhand", "Apple Chancery", cursive !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-weight: 400 !important;
   background: transparent !important;
 }
 
 #header .heading sup {
   color: var(--pc-soft) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
 }
 
@@ -223,7 +223,7 @@ h2.heading {
   text-transform: uppercase;
   letter-spacing: 0.3em;
   font-size: 0.75em !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
 }
 
 /* ---------- buttons: pink pills with a brown hairline, brown on hover ---------- */
@@ -248,7 +248,7 @@ button,
   border-radius: 999px !important;
   box-shadow: inset 0 0 0 2px var(--pc-pk), inset 0 0 0 3px var(--pc-rule), 0 4px 10px -6px var(--pc-shadow) !important;
   text-shadow: none !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
   letter-spacing: 0.01em;
   padding: 0.3em 1em !important;
@@ -312,7 +312,7 @@ fieldset dl dl {
 
 legend {
   color: var(--pc-rose) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   text-transform: uppercase;
   letter-spacing: 0.3em;
   font-size: 0.75em !important;
@@ -404,7 +404,7 @@ li.blurb:nth-of-type(even),
 
 .blurb .heading,
 .blurb h4.heading {
-  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-size: 1.2em !important;
   color: var(--pc-soft) !important;
 }
@@ -423,7 +423,7 @@ li.blurb:nth-of-type(even),
 
 .blurb .heading a + a,
 .blurb .heading a[rel="author"] {
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
   font-size: 0.85em;
 }
@@ -431,14 +431,14 @@ li.blurb:nth-of-type(even),
 .blurb .fandoms a,
 .blurb h5.fandoms a {
   color: var(--pc-soft) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
 }
 
 .blurb .datetime,
 .datetime {
   color: var(--pc-soft) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-size: 0.75em !important;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -482,7 +482,7 @@ li.freeforms a.tag {
 .blurb blockquote.userstuff,
 .blurb .summary {
   color: var(--pc-ink) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
   border-top: 1px solid var(--pc-faint) !important;
   border-bottom: 1px solid var(--pc-faint) !important;
@@ -493,7 +493,7 @@ li.freeforms a.tag {
 dl.stats,
 .blurb dl.stats {
   color: var(--pc-soft) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-size: 0.78em !important;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -549,7 +549,7 @@ dl.work.meta,
 
 dl.work.meta dt {
   color: var(--pc-rose) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-size: 0.72em !important;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -585,7 +585,7 @@ ul.work.navigation.actions {
 
 #workskin .preface .title,
 h2.title.heading {
-  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-weight: 400 !important;
   color: var(--pc-rose) !important;
   font-size: 2.6em !important;
@@ -600,7 +600,7 @@ h2.title.heading {
 #workskin .preface h3.byline.heading,
 h3.byline.heading {
   text-align: center !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
   color: var(--pc-soft) !important;
   text-transform: none !important;
@@ -615,7 +615,7 @@ h3.byline.heading {
 #workskin .chapter .preface .title,
 #chapters h3.title,
 .chapter h3.title {
-  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-weight: 400 !important;
   text-align: center !important;
   text-transform: lowercase;
@@ -644,7 +644,7 @@ h3.byline.heading {
 
 #chapters h3.title a {
   color: var(--pc-soft) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: normal;
   text-transform: uppercase;
   letter-spacing: 0.3em;
@@ -673,7 +673,7 @@ h3.byline.heading {
 #workskin .summary h3,
 #workskin .notes h3,
 #workskin .end.notes h3 {
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-size: 0.72em !important;
   letter-spacing: 0.32em;
   text-transform: uppercase;
@@ -694,7 +694,7 @@ h3.byline.heading {
 #workskin .userstuff,
 #chapters .userstuff,
 .userstuff {
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   color: var(--pc-ink);
   line-height: 1.8 !important;
 }
@@ -716,7 +716,7 @@ h3.byline.heading {
 
 #chapters .userstuff > p:first-of-type::first-letter {
   float: left;
-  font-family: "Didot", "Bodoni 72", "Playfair Display", Georgia, serif;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif;
   font-size: 3.9em;
   line-height: 0.85;
   padding: 0.06em 0.12em 0 0;
@@ -812,7 +812,7 @@ li.comment.odd,
 h4.heading.byline {
   background: transparent !important;
   color: var(--pc-soft) !important;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-style: italic;
   border-bottom: 1px solid var(--pc-faint) !important;
 }
@@ -823,7 +823,7 @@ h4.heading.byline {
 
 .comment blockquote.userstuff,
 .comment .userstuff {
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   color: var(--pc-ink) !important;
 }
 
@@ -984,7 +984,7 @@ p.message,
   text-transform: uppercase;
   text-align: center;
   color: var(--pc-rose);
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif;
   background-image: linear-gradient(90deg, transparent, var(--pc-rule) 25%, transparent 28%, transparent 72%, var(--pc-rule) 75%, transparent);
   background-size: 100% 1px;
   background-position: center;
@@ -1068,7 +1068,7 @@ dl.work.meta > dt::before {
   line-height: 1;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif;
   font-style: normal;
   color: var(--pc-pk-ink);
   background: var(--pc-pk);
@@ -1239,7 +1239,7 @@ button {
 
 .user.home .primary.header h2.heading,
 #main .header h2.heading {
-  font-family: "Hoefler Text", "Iowan Old Style", "Palatino", Georgia, serif;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif;
 }
 
 /* =====================================================================
@@ -1419,7 +1419,7 @@ dl.work.meta > dd.relationship li {
 }
 
 dl.work.meta > dd.fandom a.tag {
-  font-family: "Didot", "Bodoni 72", Georgia, serif !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
   font-size: 1.1em;
 }
 
@@ -1463,4 +1463,50 @@ dl.work.meta > dt::before {
 
 #workskin::after {
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/musicbox-cocoa.png") !important;
+}
+
+/* tag box: fleuron headings */
+
+
+html body dl.work.meta > dt {
+  margin: 0.9em auto 0.15em !important;
+}
+
+html body dl.work.meta > dt::before {
+  display: inline-block !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  font-family: "Baskerville", "Libre Baskerville", "Baskerville Old Face", Georgia, serif !important;
+  font-size: 17px !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  color: var(--pc-rose) !important;
+}
+
+html body dl.work.meta > dt.rating::before { content: "❧  Rating  ☙" !important; }
+html body dl.work.meta > dt.warning::before { content: "❧  Warnings  ☙" !important; }
+html body dl.work.meta > dt.category::before { content: "❧  Category  ☙" !important; }
+html body dl.work.meta > dt.fandom::before { content: "❧  Fandom  ☙" !important; }
+html body dl.work.meta > dt.relationship::before { content: "❧  Ships  ☙" !important; }
+html body dl.work.meta > dt.character::before { content: "❧  Characters  ☙" !important; }
+html body dl.work.meta > dt.freeform::before { content: "❧  Tags  ☙" !important; }
+html body dl.work.meta > dt.language::before { content: "❧  Language  ☙" !important; }
+html body dl.work.meta > dt.series::before { content: "❧  Series  ☙" !important; }
+html body dl.work.meta > dt.collections::before { content: "❧  Collections  ☙" !important; }
+html body dl.work.meta > dt.stats::before { content: "❧  Stats  ☙" !important; }
+
+html body dl.work.meta > dd.rating a.tag,
+html body dl.work.meta > dd.warning a.tag,
+html body dl.work.meta > dd.category a.tag {
+  font-style: normal !important;
+  font-weight: 600;
+  color: var(--pc-ink) !important;
+}
+
+html body dl.work.meta > dd.relationship li {
+  display: block !important;
 }
