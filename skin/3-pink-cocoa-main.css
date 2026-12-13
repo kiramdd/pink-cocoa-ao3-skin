@@ -2358,8 +2358,8 @@ html body dl.work.meta::after {
   background-position: center bottom;
 }
 
-html body li.blurb .header h4.heading::before,
-html body li.blurb .header h4.heading::after {
+html body li.blurb .header h4.heading > a:first-child::before,
+html body li.blurb .header h4.heading > a:first-child::after {
   content: "";
   display: inline-block;
   width: 20px;
@@ -2370,12 +2370,12 @@ html body li.blurb .header h4.heading::after {
   background-position: center;
 }
 
-html body li.blurb .header h4.heading::before {
+html body li.blurb .header h4.heading > a:first-child::before {
   margin-right: 0.5em;
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/silverware-cocoa.png");
 }
 
-html body li.blurb .header h4.heading::after {
+html body li.blurb .header h4.heading > a:first-child::after {
   margin-left: 0.5em;
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/coupeicon-cocoa.png");
 }
