@@ -1558,9 +1558,34 @@ div.announcement.group {
   font-style: italic;
 }
 
+#admin-banner .userstuff,
+#admin-banner p.submit,
+#admin-banner form,
+.announcement .userstuff {
+  border: 0 !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#admin-banner p.submit {
+  position: absolute;
+  top: 0.6em;
+  right: 0.6em;
+}
+
+#admin-banner {
+  position: relative;
+}
+
 #admin-banner button,
-#admin-banner .submit,
-#admin-banner input[type="submit"],
+#admin-banner button span,
+.announcement button,
+.announcement button span {
+  color: var(--pc-br-ink) !important;
+}
+
+#admin-banner button,
 .announcement button {
   background: var(--pc-br) !important;
   color: var(--pc-br-ink) !important;
