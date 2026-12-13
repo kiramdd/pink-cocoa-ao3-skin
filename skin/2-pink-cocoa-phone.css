@@ -166,3 +166,23 @@ html body #footer button {
   min-height: 0 !important;
   padding: 0.3em 0.8em !important;
 }
+
+/* dashboard menu on a phone: two per row so the list isn't endless */
+
+html body #dashboard ul {
+  text-align: center !important;
+  padding: 0.4em 0 !important;
+}
+
+html body #dashboard ul li {
+  display: inline-block !important;
+  float: none !important;
+  width: 47% !important;
+  vertical-align: top;
+}
+
+html body #dashboard a,
+html body #dashboard .current {
+  margin: 0.1em !important;
+  padding: 0.3em 0.2em !important;
+}
