@@ -1891,6 +1891,25 @@ li.comment .icon,
   display: none !important;
 }
 
+.blurb ul.required-tags a,
+.blurb ul.required-tags span {
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+
+/* greeting pills: brown words on pink so they read */
+
+#header #greeting ul.user > li > a,
+#header ul.user > li > a,
+#greeting .user a.dropdown-toggle {
+  color: var(--pc-pk-ink) !important;
+}
+
+#header ul.user > li > a:hover {
+  color: var(--pc-br-ink) !important;
+}
+
 
 /* ---------- dark cocoa colors ---------- */
 
