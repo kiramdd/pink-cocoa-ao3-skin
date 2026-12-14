@@ -2608,3 +2608,7 @@ html body #header #search input.text {
   width: 11em !important;
   margin-right: 0.8em !important;
 }
+
+html body .splash .module > h3.heading .title {
+  margin-left: -0.3em;
+}

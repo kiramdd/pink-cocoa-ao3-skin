@@ -2607,6 +2607,10 @@ html body #header #search input.text {
   margin-right: 0.8em !important;
 }
 
+html body .splash .module > h3.heading .title {
+  margin-left: -0.3em;
+}
+
 
 /* ---------- dark cocoa colors ---------- */
 
