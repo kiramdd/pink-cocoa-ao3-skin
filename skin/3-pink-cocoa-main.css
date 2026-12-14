@@ -2612,3 +2612,45 @@ html body #header #search input.text {
 html body .splash .module > h3.heading .title {
   margin-left: -0.3em;
 }
+
+/* Dec 14: food and drink drawings off for now (roses and flourishes stay) */
+
+html:root body .splash .module h3.heading::before,
+html:root body #main.splash .module > h3.heading::before,
+html:root body li.blurb .header h4.heading > a:first-child::before,
+html:root body li.blurb .header h4.heading > a:first-child::after,
+html:root body .splash .favorite::after,
+html:root body #workskin::after {
+  content: none !important;
+  display: none !important;
+  background-image: none !important;
+}
+
+html:root body .splash .module > h3.heading .title {
+  margin-left: 0 !important;
+}
+
+html:root body .splash .favorite ul,
+html:root body .splash .favorite p,
+html:root body .splash .favorite ol {
+  padding-right: 0 !important;
+}
+
+html:root body .splash .favorite {
+  min-height: 0 !important;
+}
+
+html:root body #workskin .summary h3.heading,
+html:root body #workskin .notes h3.heading,
+html:root body #workskin .end.notes h3.heading {
+  background-image: none !important;
+  padding-top: 0 !important;
+}
+
+html:root body #main dl.work.meta {
+  padding: 2em 1.4em 1.6em !important;
+  background-image: repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-size: auto !important;
+  background-repeat: repeat !important;
+  background-position: left top !important;
+}
