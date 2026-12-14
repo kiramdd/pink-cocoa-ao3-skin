@@ -2482,6 +2482,25 @@ html body dl.work.meta dl.stats {
   margin-right: auto !important;
 }
 
+/* computer screens: the work page lines up in one centered column the width of the story box */
+
+html body #main dl.work.meta,
+html body #main #feedback,
+html body #main .work.navigation.actions,
+html body #main #series,
+html body #main .bookmark.module {
+  max-width: 46em;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  float: none !important;
+  box-sizing: border-box;
+}
+
+html body #main .work.navigation.actions {
+  text-align: center !important;
+  width: auto !important;
+}
+
 
 /* ---------- dark cocoa colors ---------- */
 
