@@ -2571,16 +2571,17 @@ html body #main .work ul.actions {
 
 html body #main dl.work.meta {
   padding: 2em 4.4em 2.8em !important;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/martiniicon-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/silverware-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
-  background-size: 66px 77px, 38px 62px, 40px 64px, 104px 78px, 58px 33px, 58px 33px, auto !important;
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat !important;
-  background-position: left 10px top 14%, right 16px top 34%, left 18px top 62%, right 8px top 80%, left 12px bottom 12px, right 12px bottom 12px, left top !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/martiniicon-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/silverware-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png"), repeating-linear-gradient(90deg, var(--pc-stripe) 0px, var(--pc-stripe) 1px, transparent 1px, transparent 5px) !important;
+  background-size: 66px 77px, 38px 62px, 40px 64px, 82px 62px, auto !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat !important;
+  background-position: left 10px top 14%, right 16px top 34%, left 18px top 62%, right 6px top 80%, left top !important;
 }
 
 html body dl.work.meta > dd.stats {
-  padding-top: 1.6em !important;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-tr-cocoa.png") !important;
-  background-size: 58px 33px, 58px 33px !important;
-  background-repeat: no-repeat, no-repeat !important;
-  background-position: left -3.6em top 0, right -3.6em top 0 !important;
+  padding-top: 1.8em !important;
+  padding-bottom: 1.8em !important;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-tr-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-bl-cocoa.png"), url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/flourish-br-cocoa.png") !important;
+  background-size: 52px 30px, 52px 30px, 52px 30px, 52px 30px !important;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat !important;
+  background-position: left top, right top, left bottom, right bottom !important;
 }
