@@ -2553,6 +2553,34 @@ html body #dashboard li {
   margin-bottom: 0.1em !important;
 }
 
+html body #main h2.heading {
+  text-align: center !important;
+  float: none !important;
+}
+
+html body #main div.navigation.actions,
+html body #main div.navigation.actions > ul {
+  float: none !important;
+  clear: both;
+  text-align: center !important;
+  width: auto !important;
+}
+
+/* filter sidebar: plain rows, no boxes */
+
+html body form.filters dt,
+html body form.filters dd,
+html body form.filters .expander,
+html body form.filters dl {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+html body form.filters dt {
+  border-bottom: 1px solid var(--pc-faint) !important;
+}
+
 
 /* ---------- dark cocoa colors ---------- */
 
