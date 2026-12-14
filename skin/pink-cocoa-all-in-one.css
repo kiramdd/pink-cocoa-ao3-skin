@@ -2488,7 +2488,7 @@ html body #main .work > .wrapper,
 html body #main #feedback,
 html body #main #series,
 html body #main .bookmark.module {
-  max-width: 46em;
+  max-width: 775px;
   margin-left: auto !important;
   margin-right: auto !important;
   float: none !important;
