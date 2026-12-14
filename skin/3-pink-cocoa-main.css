@@ -2541,3 +2541,16 @@ html body li.blurb dl.stats dd {
   margin: 0 1.2em 0 0 !important;
   width: auto !important;
 }
+
+html body #main .work.listbox > h3.heading,
+html body #main .bookmark.listbox > h3.heading,
+html body #main .series.listbox > h3.heading {
+  display: block !important;
+  width: auto !important;
+  text-align: center !important;
+}
+
+html body #dashboard li {
+  margin-top: 0.1em !important;
+  margin-bottom: 0.1em !important;
+}
