@@ -2388,7 +2388,7 @@ html body .splash .favorite::after {
   content: "";
   position: absolute;
   right: 0.4em;
-  bottom: 0.4em;
+  top: 3.6em;
   width: 86px;
   height: 100px;
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-cocoa.png");
@@ -2498,6 +2498,45 @@ html body #main .bookmark.module {
 
 html body #main .work.navigation.actions {
   text-align: center !important;
+  width: auto !important;
+}
+
+/* centering sweep for computer screens */
+
+html body #main > h2.heading,
+html body #main > .heading,
+html body #main .module > h3.heading,
+html body #main .user.home > h3.heading,
+html body #main .work.listbox > h3.heading {
+  text-align: center !important;
+  float: none !important;
+}
+
+html body .splash .module > h3.heading {
+  text-align: left !important;
+}
+
+html body #main > ul.navigation,
+html body #main > .navigation.actions,
+html body #main > ul.actions,
+html body #main > p.navigation,
+html body #main ol.pagination,
+html body li.blurb ul.actions {
+  float: none !important;
+  clear: both;
+  text-align: center !important;
+  width: auto !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+html body li.blurb dl.stats dt {
+  margin: 0 0.35em 0 0 !important;
+  width: auto !important;
+}
+
+html body li.blurb dl.stats dd {
+  margin: 0 1.2em 0 0 !important;
   width: auto !important;
 }
 
