@@ -2486,9 +2486,8 @@ html body dl.work.meta dl.stats {
 
 /* computer screens: the work page lines up in one centered column the width of the story box */
 
-html body #main dl.work.meta,
+html body #main .work > .wrapper,
 html body #main #feedback,
-html body #main .work.navigation.actions,
 html body #main #series,
 html body #main .bookmark.module {
   max-width: 46em;
@@ -2582,4 +2581,16 @@ html body form.filters dl {
 
 html body form.filters dt {
   border-bottom: 1px solid var(--pc-faint) !important;
+}
+
+html body #main .work > .wrapper dl.work.meta {
+  max-width: none;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+html body #main ul.work.navigation.actions {
+  float: none !important;
+  text-align: center !important;
+  width: auto !important;
 }
