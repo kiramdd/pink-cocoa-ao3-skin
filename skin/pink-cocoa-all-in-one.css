@@ -2554,6 +2554,7 @@ html body #dashboard li {
 }
 
 html body #main h2.heading {
+  display: block !important;
   text-align: center !important;
   float: none !important;
 }
