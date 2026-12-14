@@ -2428,23 +2428,35 @@ html body dl.work.meta dl.stats dd {
   margin-right: 1em !important;
 }
 
-/* the still life sits in the open space to the right of the Language heading */
+/* a matched pair either side of the Language heading: the cake on the left, the wine on the right */
 
 html body dl.work.meta > dd.language {
   position: relative;
 }
 
+html body dl.work.meta > dd.language::before,
 html body dl.work.meta > dd.language::after {
   content: "";
   position: absolute;
-  right: 0.2em;
-  bottom: -0.4em;
-  width: 104px;
-  height: 78px;
-  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png");
+  bottom: -0.2em;
+  width: 86px;
+  height: 66px;
   background-size: contain;
   background-repeat: no-repeat;
+}
+
+html body dl.work.meta > dd.language::before {
+  right: 50%;
+  margin-right: 76px;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-cocoa.png");
   background-position: right bottom;
+}
+
+html body dl.work.meta > dd.language::after {
+  left: 50%;
+  margin-left: 76px;
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-cocoa.png");
+  background-position: left bottom;
 }
 
 /* stats in the tag box: label and number kept together, two pairs a row */

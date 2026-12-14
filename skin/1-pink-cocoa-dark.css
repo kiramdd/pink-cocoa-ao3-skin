@@ -98,3 +98,7 @@ html:root dl.work.meta {
 html:root dl.work.meta > dd.language::after {
   background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/tablesetting-pink.png");
 }
+
+html:root dl.work.meta > dd.language::before {
+  background-image: url("https://raw.githubusercontent.com/kiramdd/pink-cocoa-ao3-skin/main/cake-pink.png");
+}
